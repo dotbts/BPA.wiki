@@ -1,0 +1,1 @@
+Situation Assessment Meeting: [recording](https://www.youtube.com/watch?v=wNxqvG_knTs), slides
