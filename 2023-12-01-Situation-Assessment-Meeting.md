@@ -7,7 +7,7 @@ Friday, December 1, 2023 @ 1-3pm ET (virtual)
 * Discuss potential strategic direction of the collaboration.
 * Communicate next steps.
 
-### Facilitators: 
+### Facilitators
 [Bureau of Transportation Statistics](https://www.bts.gov/)
 * Derald Dudley, Transportation Theme Lead of the National Spatial Data Infrastructure 
 * Justyna Goworowska, Spatial Transportation Data Analyst
