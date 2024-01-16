@@ -24,4 +24,9 @@ Friday, December 1, 2023 @ 1-3pm ET (virtual)
 6. General Q&A - all attendees, facilitated by Cyrus Chimento
 7. Conclusion - Derald Dudley
 
-
+### Meeting Outputs
+* [Resource List](https://github.com/dotbts/BPA/blob/main/documents/meeting-slides/20231201%20Output%201%20-%20Resource%20List.pdf): Links shared by participants during the meeting.
+* [Discussion, Jamboard, and Chat Notes](https://github.com/dotbts/BPA/blob/main/documents/meeting-slides/20231201%20Output%202.1%20-%20Discussion%2C%20Jamboard%2C%20and%20Chat%20Notes.pdf): Raw notes from the discussion
+* [Discussion Themes](https://github.com/dotbts/BPA/blob/main/documents/meeting-slides/20231201%20Output%202.2%20-%20Discussion%20Themes.pdf): Raw notes from the discussion, organized into themes
+* [Discussion Theme Summary](https://github.com/dotbts/BPA/blob/main/documents/meeting-slides/20231201%20Output%202.3%20-%20Discussion%20Theme%20Summary.pdf): Short, 2-page summary of the discussion themes
+* [Attendees and Affiliations](https://github.com/dotbts/BPA/blob/main/documents/meeting-slides/20231201%20Output%203%20-%20Attendees%20and%20Affiliations.pdf): Names of meeting attendees, as recorded on Microsoft Teams, and their affiliations, if known
