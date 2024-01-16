@@ -2,8 +2,6 @@ Thursday, January 18, 2024 @ 1-2pm ET (virtual)
 
 recording | slides
 
-### Purpose
-
 ### Facilitators
 [Bureau of Transportation Statistics](https://www.bts.gov/)
 
