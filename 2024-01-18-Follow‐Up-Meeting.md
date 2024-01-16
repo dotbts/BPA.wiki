@@ -15,7 +15,7 @@ recording | slides
 1. Welcome
 2. Review shared motivations
 3. Review draft collaboration framework
-4. Develop ground rules for decision-making
-5. Discussion: collaboration purpose and scope
-6. GitHub activity
+4. GitHub activity
+5. Develop ground rules for decision-making
+6. Discussion: collaboration purpose and scope
 7. Closing
