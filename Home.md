@@ -1,5 +1,5 @@
 ## Key Documents
-* [Collaboration Framework DRAFT](https://github.com/dotbts/BPA/blob/main/documents/drafts/CollaborationFramework.md)
+* [Collaboration Framework](https://github.com/dotbts/BPA/blob/main/documents/drafts/CollaborationFramework.md)
 * [Use Case Discovery](https://docs.google.com/document/d/1secXbvyBYjraO4CKUKHSavcfMAj5x4wrTIwIxHNjSBg/edit?usp=sharing)
 * [Data Representation Categories](https://docs.google.com/document/d/1oFQEplgyjpQnwOOCZzime_AoCcAtwrRN6cM9kaylds0/edit?usp=sharing)
 
