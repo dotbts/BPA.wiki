@@ -4,8 +4,8 @@
 * [Data Representation Categories](https://docs.google.com/document/d/1oFQEplgyjpQnwOOCZzime_AoCcAtwrRN6cM9kaylds0/edit?usp=sharing)
 
 ## Subgroups
-* [Specification Development](https://github.com/dotbts/BPA/wiki/SpecificationDevelopmentSG)
-* [Data Practices](https://github.com/dotbts/BPA/wiki/DataPracticesSG)
+* [Specification Development](https://github.com/dotbts/BPA/wiki/SpecificationDevelopmentSG/edit?usp=sharing)
+* [Data Practices](https://github.com/dotbts/BPA/wiki/DataPracticesSG/edit?usp=sharing)
 
 ## Recent Activity
 
