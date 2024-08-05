@@ -1,7 +1,7 @@
 ## Key Documents
 * [Collaboration Framework](https://github.com/dotbts/BPA/blob/main/documents/drafts/CollaborationFramework.md)
 * [Use Case Discovery](https://docs.google.com/document/d/1secXbvyBYjraO4CKUKHSavcfMAj5x4wrTIwIxHNjSBg)
-* [Data Representation Categories](https://docs.google.com/document/d/1oFQEplgyjpQnwOOCZzime_AoCcAtwrRN6cM9kaylds0)
+* [Data Representation Categories](https://docs.google.com/document/d/1oFQEplgyjpQnwOOCZzime_AoCcAtwrRN6cM9kaylds0/share)
 
 ## Subgroups
 * [Specification Development](https://github.com/dotbts/BPA/wiki/SpecificationDevelopmentSG/)
