@@ -8,7 +8,7 @@
 * [Data Practices](https://github.com/dotbts/BPA/wiki/DataPracticesSG/)
 
 ## Recent Activity
-
+* [2024-08-27 Meeting](https://github.com/dotbts/BPA/wiki/2024-08-27)
 * [2024-07-25 Meeting](https://github.com/dotbts/BPA/wiki/2024-07-25)
 * [2024-06-27 Meeting](https://github.com/dotbts/BPA/wiki/2024-06-27)
 * [2024-05-30 Meeting](https://github.com/dotbts/BPA/wiki/2024-05-30)
