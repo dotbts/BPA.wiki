@@ -4,8 +4,9 @@
 * [Data Representation Categories](https://docs.google.com/document/d/1oFQEplgyjpQnwOOCZzime_AoCcAtwrRN6cM9kaylds0)
 
 ## Subgroups
-* [Specification Development](https://github.com/dotbts/BPA/wiki/SpecificationDevelopmentSG/)
 * [Data Practices](https://github.com/dotbts/BPA/wiki/DataPracticesSG/)
+* [Outreach](https://github.com/dotbts/BPA/wiki/Outreach-Subgroup)
+* [Specification Development](https://github.com/dotbts/BPA/wiki/SpecificationDevelopmentSG/)
 
 ## Recent Activity
 * [2025-01-30 Meeting](https://github.com/dotbts/BPA/wiki/2025-01-30) 
