@@ -1,7 +1,6 @@
 ## Key Documents
-* [Purpose and Scope](https://github.com/dotbts/BPA/wiki/Purpose-and-Scope)
-* [Guiding Principles](https://github.com/dotbts/BPA/wiki/Guiding-Principles)
 * [Collaboration Framework](https://github.com/dotbts/BPA/blob/main/documents/drafts/CollaborationFramework.md)
+* [Guiding Principles](https://github.com/dotbts/BPA/wiki/Guiding-Principles)
 * [Data Specifications Field Scan](https://github.com/dotbts/BPA/wiki/Data-Specifications-Field-Scan)
 * [Use Cases](https://github.com/dotbts/BPA/wiki/Use-Cases)
 * [Data Representation Categories](https://docs.google.com/document/d/1oFQEplgyjpQnwOOCZzime_AoCcAtwrRN6cM9kaylds0)
