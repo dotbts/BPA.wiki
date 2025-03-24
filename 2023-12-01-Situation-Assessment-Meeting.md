@@ -1,6 +1,6 @@
 Friday, December 1, 2023 @ 1-3pm ET (virtual)
 
-[Slides](https://github.com/dotbts/BPA/blob/main/documents/meeting-slides/20231201_Situation_Assessment_Meeting.pdf) | [Discussion Theme Summary](https://github.com/dotbts/BPA/blob/main/documents/meeting-slides/20231201%20Output%202.3%20-%20Discussion%20Theme%20Summary.pdf)
+[Slides](https://github.com/dotbts/BPA/blob/main/documents/meeting-slides/20231201_Situation_Assessment_Meeting.pdf) | [Discussion Theme Summary](https://github.com/dotbts/BPA/blob/main/documents/meeting-slides/Discussion%20Theme%20Summary.pdf)
 
 ### Purpose
 * Gauge interest in collaboration on bike, pedestrian, and accessibility infrastructure data.
