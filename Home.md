@@ -3,7 +3,7 @@
 * [Guiding Principles](https://github.com/dotbts/BPA/wiki/Guiding-Principles)
 * [Data Specifications Field Scan](https://github.com/dotbts/BPA/wiki/Data-Specifications-Field-Scan)
 * [Use Cases](https://github.com/dotbts/BPA/wiki/Use-Cases)
-* [Data Representation Categories](https://github.com/dotbts/BPA/blob/main/documents/drafts/Data%20Representation%20Categories.pdf)
+* [Data Representation Categories](https://github.com/dotbts/BPA/blob/main/documents/meeting-slides/Data%20Representation%20Categories.pdf)
 
 ## Subgroups
 * [Data Practices](https://github.com/dotbts/BPA/wiki/DataPracticesSG/)
