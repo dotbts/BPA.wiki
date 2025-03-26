@@ -36,7 +36,7 @@ Thursday, January 18, 2024 @ 1-2pm ET (virtual)
 - One vote per participating organization.
 
 4. GitHub activity
-- Tutorial ([see recording](https://www.youtube.com/watch?v=D6Sgyxjvzm4&t=597s))
+- Tutorial
     - Create an account on GitHub 
     - Follow the GitHub repository 
     - Join a discussion 
@@ -47,7 +47,7 @@ Thursday, January 18, 2024 @ 1-2pm ET (virtual)
 5. Discussion: Develop ground rules for decision-making
 - We need to agree on ground rules in order to move forward with the collaboration.
 - The proposed ground rules are taken from the [Work Zone Data Exchange (WZDx)](https://www.transportation.gov/av/data/wzdx) working group within the FGDC Transportation Subcommittee.
-- [Discussion on ground rules](https://github.com/dotbts/BPA/discussions/6)
+- Discussion on ground rules
     - Is it implicit in these ground rules that we are working on a specification? Is that true? How do we coordinate a specification effort with others that are working on similar efforts? 
         - BTS’ goal is to develop or adopt a vendor and platform-independent specification that everyone can convert to or convert from.
         - There are pockets of specification development already happening; part of the goal of this collaboration is for these efforts to coordinate and align, which may involve some compromise content, etc. 
@@ -55,7 +55,7 @@ Thursday, January 18, 2024 @ 1-2pm ET (virtual)
     - Subcommittees requiring four producers is too high. Some producers provide intermittent support for these data, like adding a curb ramp here and there, while others create datasets for entire regions; depending on whether both of these organizations would be considered producers, the bar may be too high.
     - We want to formally adopt ground rules in the next meeting 
 
-6. [Discussion: collaboration purpose and scope](https://github.com/dotbts/BPA/discussions/5)
+6. Discussion: collaboration purpose and scope
 - Purpose will impact the collaboration framework, the objectives that this group pursues, and language we can use in communicating about this collaboration and its aims.
 - What do you think is the most important thing for this collaboration to make progress on? 
     - Is the overall aim of the data we are interested in to make them routable or just digital representations? These are two pretty different lines of work.
