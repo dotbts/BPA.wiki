@@ -37,6 +37,10 @@ Examples of use cases identified include:
 
 This bucket of use cases is expected to align more with a graph network representation, in which sidewalks, bike lanes and other routes are represented as geospatial linear features, and curb cuts, signals and other smaller infrastructure at a specific point are represented as nodes. Some graph network representations represent intersections and crosswalks as nodes. Other representations use geospatial polygons instead of lines to show the space taken up by the infrastructure, as well as its specific placement. 
 
-These use cases were defined through a phased process. In the spring of 2024, members of NC-BPAID participated in a brainstorming session to generate use case ideas and begin to consider what kind of data would be needed. In the summer and fall of 2024, the use cases were further detailed and new use cases added, then the use cases were grouped by type and found to fall primarily into the two buckets above. 
+### Process
+
+These use cases were defined through a phased process: 
+- In March 2024, members of NC-BPAID participated in a brainstorming session to generate use case ideas and begin to consider what kind of data would be needed. See the notes from this session in the [Use Case Discovery - Summary](https://github.com/dotbts/BPA/blob/main/documents/meeting-documents/Use%20Case%20Discovery%20-%20Summary.pdf).
+- In the summer and fall of 2024, the use cases were further detailed and new use cases added, then the use cases were grouped by type and found to fall primarily into the two buckets above. 
 
 As NC-BPAID’s work evolves, our definition of use cases may also be updated.
