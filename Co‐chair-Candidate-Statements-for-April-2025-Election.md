@@ -1,4 +1,3 @@
-# Co-chair Candidate Statements for April 2025 Election
 ### Anat Caspi
 *Director, Taskar Center for Accessible Technology*
 
