@@ -41,6 +41,6 @@ This bucket of use cases is expected to align more with a graph network represen
 
 These use cases were defined through a phased process: 
 - In March 2024, members of NC-BPAID participated in a brainstorming session to generate use case ideas and begin to consider what kind of data would be needed. See the notes from this session in the [Use Case Discovery - Summary](https://github.com/dotbts/BPA/blob/main/documents/meeting-documents/Use%20Case%20Discovery%20-%20Summary.pdf).
-- In the summer and fall of 2024, the use cases were further detailed and new use cases added, then the use cases were grouped by type and found to fall primarily into the two buckets above. 
+- In the summer and fall of 2024, the use cases were further detailed and new use cases added, then the use cases were grouped by type and found to fall primarily into the two buckets above. Download a copy of the [Use Case Matrix](https://github.com/dotbts/BPA/raw/49c8aea75cd40bb36d0cabdf6e0fb7c59fc3b987/documents/main-documents/UseCaseMatrix_04082025.xlsx) (last updated 4/8/2025) to dig into individual use cases in more depth.
 
 As NC-BPAID’s work evolves, our definition of use cases may also be updated.
