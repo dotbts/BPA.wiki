@@ -10,7 +10,10 @@
 * [Outreach](https://github.com/dotbts/BPA/wiki/Outreach-Subgroup)
 * [Specification Development](https://github.com/dotbts/BPA/wiki/SpecificationDevelopmentSG/)
 
-## Recent Activity
+## Next Meeting
+* [2025-07-31 Meeting](https://github.com/dotbts/BPA/wiki/2025-07-31)
+
+## Past Meetings
 * [2025-06-26 Meeting](https://github.com/dotbts/BPA/wiki/2025-06-26)
 * [2025-05-29 Meeting](https://github.com/dotbts/BPA/wiki/2025-05-29) 
 * [2025-04-01 Meeting](https://github.com/dotbts/BPA/wiki/2025-04-01) 
