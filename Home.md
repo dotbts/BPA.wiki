@@ -11,9 +11,10 @@
 * [Specification Development](https://github.com/dotbts/BPA/wiki/SpecificationDevelopmentSG/)
 
 ## Next Meeting
-* [2025-09-25 Meeting](https://github.com/dotbts/BPA/wiki/2025-09-25)
+* [2025-10-30 Meeting]
 
 ## Past Meetings
+* [2025-09-25 Meeting](https://github.com/dotbts/BPA/wiki/2025-09-25)
 * [2025-07-31 Meeting](https://github.com/dotbts/BPA/wiki/2025-07-31)
 * [2025-06-26 Meeting](https://github.com/dotbts/BPA/wiki/2025-06-26)
 * [2025-05-29 Meeting](https://github.com/dotbts/BPA/wiki/2025-05-29) 
